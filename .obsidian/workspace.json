@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
-                "mode": "source",
+                "file": "30_Areas/Family.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "Family"
             }
           }
         ],
@@ -189,6 +189,14 @@
   },
   "active": "423194c8fe4cb01f",
   "lastOpenFiles": [
+    "30_Areas/Career.md",
+    "30_Areas/Self.md",
+    "30_Areas/Home.md",
+    "30_Areas/Reading Writing.md",
+    "10_Projects/Car battery.md",
+    "10_Projects/_Weekly review.md",
+    "10_Projects/_Active projects.md",
+    "README.md",
     "Home.md"
   ]
 }
