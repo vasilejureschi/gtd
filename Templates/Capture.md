@@ -1,0 +1,1 @@
+- [ ] {{VALUE}} #inbox 📅 {{DATE:YYYY-MM-DD}}
